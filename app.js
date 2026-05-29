@@ -1,5 +1,5 @@
-const APPS_SCRIPT_BASE_URL = 'PEGAR_URL_DE_WEB_APP';
-const PRODUCTION_PANEL_URL = 'PEGAR_URL_PANEL_PRODUCCION';
+const APPS_SCRIPT_BASE_URL = 'https://script.google.com/macros/s/AKfycbz0RtWBooE83gRtE7n47kyQBX8oQOxuZCfGAeRzSWA8KzZRoiuC5CvvitoHIbjRpquJ/exec';
+const PRODUCTION_PANEL_URL = 'https://script.google.com/macros/s/AKfycbz0RtWBooE83gRtE7n47kyQBX8oQOxuZCfGAeRzSWA8KzZRoiuC5CvvitoHIbjRpquJ/exec?admin=tribu';
 
 const SCAN_DEBOUNCE_MS = 2500;
 
